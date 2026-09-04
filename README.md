@@ -4,7 +4,7 @@
 <p align="center">
   🎓 Information and Communication Engineering student at Chulalongkorn University
   <br />
-  🧑‍💻 Fullstack developer ‖ 🤓 Vim enjoyer
+  🧑‍💻 Fullstack developer
 </p>
 
 #### <p align="center">Frameworks and tools I have experience with</p>
